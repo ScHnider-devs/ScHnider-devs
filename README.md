@@ -8,6 +8,12 @@
 
 ---
 
+### Projects
+
+| Project | Description | Status |
+|---|---|---|
+| **Redzone** | High-performance Windows D3D12 compatibility layer: rendering fixes, stable frame pacing, measured performance. GPL-3.0. | In development |
+
 ### What I work on
 
 - **Rendering &amp; GPU performance** &mdash; D3D12, shader translation, frame pacing, VRAM and streaming.
